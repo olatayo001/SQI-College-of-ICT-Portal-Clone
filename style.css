@@ -1,0 +1,357 @@
+* {
+    padding: 0px;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+.mn {
+    margin: 0% 20%;
+}
+
+nav {
+    background-color: rgb(247, 246, 245);
+    border: 1px 0 solid wheat;
+    display: flex;
+    justify-content: center;
+    /* flex-direction: row; */
+    /* flex-wrap: wrap; */
+    /* height: 100px; */
+    width: 100%;
+    gap: 10vw;
+    position: fixed;
+    top: 0;
+}
+
+.nav1 {
+    padding-top: 20px;
+    display: inline;
+    flex-wrap: wrap;
+}
+
+.nav2 {
+    display: flex;
+    gap: 50px;
+    padding: 10px;
+    font-weight: 900;
+}
+
+.n1 {
+    font-weight: bolder;
+    font-size: 70px;
+    max-width: 450px;
+}
+
+.n3 {
+    /* border: 1px solid black; */
+    width: 350px;
+    height: 700px;
+    padding: 20px;
+}
+
+.n5 {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+button {
+    padding: 20px 40px;
+    border-radius: 15px;
+    background-color: rgb(0, 32, 138);
+    color: white;
+    font-size: large;
+    font-weight: 600;
+    margin: 20px 0;
+}
+
+.n2 {
+    font-size: 40px;
+    margin-bottom: 50px;
+}
+
+.card {
+    width: 300px;
+    height: 300px;
+}
+
+.n4 {
+    font-size: 14px;
+    line-height: 2.0;
+    max-width: fit-content;
+    font-weight: 500;
+}
+
+.n6 {
+    margin: 35px 0;
+    font-size: x-large;
+    font-weight: bolder;
+}
+
+.n7 {
+    margin: 35px 0;
+    text-decoration: underline;
+    font-size: larger;
+    font-weight: bold;
+}
+
+.exp {
+    line-height: 3.0;
+    text-decoration: underline 3px black;
+    font-size: large;
+    /* border: 1px solid black; */
+    width: 100%;
+    display: flex;
+    gap: 30px;
+}
+
+.exp1 {
+    /* border: solid 1px black; */
+    max-width: 380px;
+    /* padding: 25px; */
+}
+
+.cs {
+    height: 600px;
+    width: 45%;
+    padding: 50px;
+    border: 1px solid black;
+    border-radius: 40px;
+    margin: 2%;
+
+}
+
+.mgk {
+    width: 95%;
+    height: 40%;
+}
+
+.ks {
+    margin: 50px 0;
+    /* gap: 5%; */
+    display: flex;
+    flex-wrap: wrap;
+    text-align: start;
+}
+
+.bs {
+    max-height: max-content;
+    /* max-width: 40%; */
+    margin: 5%;
+
+}
+
+
+.ari {
+    margin: 30px 0;
+    font-size: 25px;
+}
+
+.nik {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 30px;
+}
+
+.jb {
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 2.0;
+    margin: 10px 20px;
+}
+
+.ch {
+    font-size: 30px;
+    font-weight: 700;
+    margin: 7% 0;
+}
+
+#ls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 50px;
+    margin-bottom: 15%;
+}
+
+#al {
+    width: 200px;
+    height: 100px;
+}
+
+@media (max-width: 1700px) {
+    * {
+        zoom: 95%;
+    }
+
+}
+
+@media (max-width: 1600px) {
+    * {
+        zoom: 95%;
+    }
+
+}
+
+@media (max-width: 1550px) {
+    * {
+        zoom: 92.5%;
+    }
+}
+
+@media (max-width: 1500px) {
+
+    * {
+        zoom: 92.5%;
+    }
+}
+
+@media (max-width: 1400px) {
+    * {
+        zoom: 90%;
+    }
+}
+
+@media (max-width: 1350px) {
+    * {
+        zoom: 90%;
+    }
+}
+
+@media (max-width: 1300px) {
+    * {
+        zoom: 88.5%;
+    }
+}
+
+@media (max-width: 1250px) {
+    * {
+        zoom: 88.5%;
+    }
+}
+
+@media (max-width: 1200px) {
+    * {
+        zoom: 88.5%;
+    }
+}
+
+@media (max-width: 1150px) {
+    * {
+        zoom: 88.5%;
+    }
+}
+
+
+@media (max-width: 1100px) {
+    * {
+        zoom: 87.5%;
+    }
+}
+
+@media (max-width: 1050px) {
+    * {
+        zoom: 87.5%;
+    }
+}
+
+@media (max-width: 1000px) {
+    * {
+        zoom: 85%;
+    }
+}
+
+@media (max-width: 900px) {
+    * {
+        zoom: 83.5%;
+    }
+}
+
+@media (max-width: 850px) {
+    * {
+        zoom: 82.5%;
+    }
+}
+
+@media (max-width: 800px) {
+    * {
+        zoom: 81.5%;
+    }
+}
+
+@media (max-width: 750px) {
+    * {
+        zoom: 81.5%;
+    }
+}
+
+@media (max-width: 700px) {
+    * {
+        zoom: 78.5%;
+    }
+}
+
+@media (max-width: 650px) {
+    * {
+        zoom: 78.5%;
+    }
+}
+
+@media (max-width: 625px) {
+    * {
+        zoom: 77%;
+    }
+}
+
+@media (max-width: 600px) {
+    * {
+        zoom: 76.5%;
+    }
+}
+
+@media (max-width: 575px) {
+    * {
+        zoom: 76%;
+    }
+}
+
+@media (max-width: 550px) {
+    * {
+        zoom: 74.5%;
+    }
+}
+
+@media (max-width: 525px) {
+    * {
+        zoom: 73.5%;
+    }
+}
+
+@media (max-width: 500px) {
+    * {
+        zoom: 72%;
+    }
+}
+
+@media (max-width: 475px) {
+    * {
+        zoom: 72%;
+    }
+}
+
+@media (max-width: 450px) {
+    * {
+        zoom: 71.5%;
+    }
+}
+
+@media (max-width: 400px) {
+    * {
+        zoom: 70%;
+    }
+}
+
+@media (max-width: 300px) {
+    * {
+        zoom: 77.5%;
+    }
+}
